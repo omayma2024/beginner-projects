@@ -1,0 +1,23 @@
+days_input=input("days_input:")
+Meal_name=input("Meal_Name:")
+calories=float(input("calories(kcal):"))
+protein=float(input("protein (g):"))
+carbs= float(input("carbs (g):"))
+meal_cost=float(input("meal_cost:"))
+tax_pct=float(input("tax_pct%:"))
+weeks=int(input("weeks:"))
+plan_days=[n.strip () for n in days_input. split (",")]
+weekly_base= meal_cost*len(plan_days)
+weekly_total=weekly_base + (weekly_base  * tax_pct /100)
+grand_total=weeks*weekly_total
+print("_"*30)
+print(f"days_input : {days_input}")
+print(f"meal_cost : {meal_cost:.0f}")
+print(f"tax_pac : { tax_pct:.0f}%")
+print(f"weekly_base: {weekly_base:.0f}")
+print(f"weekly_total :{weekly_total:.0f} ")
+print(f"grand_total:{grand_total:.0f}")
+print(f"Meal:{meal_name} | colaries {calories:.0f} kcal | protein:{protein:.0f} g | Carbs:{carbs:.0f} g")
+print("_"*30)
+for days in plan_days:
+  print(f"({days:<8} pays Rs ({meal_cost:,.2f}")
